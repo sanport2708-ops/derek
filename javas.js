@@ -65,4 +65,7 @@ console.log(T);
 // length method in javascript used to know how many datas you have inside your array
 let U = ["ada","obi","bobo"]
 let V = U.length
-console.log(V);
+console.log(V)
+
+let W = ["sere"]
+console.log(W)
